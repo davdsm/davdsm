@@ -72,6 +72,12 @@ Languages: **Portuguese** · **English** · a little Spanish.
 
 ---
 
+### Currently tending
+
+Open to thoughtful collaborations — websites, product UI, and identity systems that want to grow slowly and well.
+
+---
+
 ### Growing elsewhere
 
 <div align="center">
