@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="120" viewBox="0 0 560 120" role="img" aria-label="Grown, not built.">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6db882"/>
+      <stop offset="100%" stop-color="#357248"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(248,8)">
+    <path d="M32 96 V 48" stroke="#4a9460" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M32 50 C 32 18, 10 2, -24 2 C -24 42, -2 58, 32 50 Z" fill="url(#leaf)"/>
+    <path d="M32 50 C 32 18, 54 2, 88 2 C 88 42, 66 58, 32 50 Z" fill="#4a9460" opacity="0.85"/>
+  </g>
+  <text x="280" y="112" text-anchor="middle" fill="#7a8a7e" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18">Grown, not built.</text>
+</svg>

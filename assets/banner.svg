@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="DAVDSM  Grown, not built.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a0f"/>
+      <stop offset="55%" stop-color="#122219"/>
+      <stop offset="100%" stop-color="#1a3523"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6db882"/>
+      <stop offset="100%" stop-color="#357248"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="42%" r="35%">
+      <stop offset="0%" stop-color="#357248" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0a1a0f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+
+  <!-- soft ground line -->
+  <path d="M0 300 C 220 270, 380 320, 560 295 C 760 265, 940 310, 1200 280 L 1200 360 L 0 360 Z" fill="#0e1f14" opacity="0.9"/>
+
+  <!-- leaf mark -->
+  <g transform="translate(980,78)">
+    <path d="M40 168 V 88" stroke="#4a9460" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <path d="M40 90 C 40 40, 8 14, -42 14 C -42 74, -8 100, 40 90 Z" fill="url(#leaf)" opacity="0.95"/>
+    <path d="M40 90 C 40 40, 72 14, 122 14 C 122 74, 88 100, 40 90 Z" fill="#4a9460" opacity="0.85"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="72" y="148" fill="#edf7ef" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" letter-spacing="8">DAVDSM</text>
+  <text x="74" y="198" fill="#6db882" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="6">GROWN, NOT BUILT.</text>
+  <text x="74" y="248" fill="#a3d4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22">Portuguese studio of design &amp; code</text>
+</svg>
