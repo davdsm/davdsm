@@ -29,6 +29,8 @@ I'm **David** — founder of [DAVDSM](https://davdsm.pt), a Portuguese studio of
 
 I build calm, crafted interfaces for brands that want to feel grown, not assembled. React, TypeScript, and careful motion — rooted in real client work since 2019.
 
+Languages: **Portuguese** · **English** · a little Spanish.
+
 ```text
   studio ─────────── Portugal
   craft  ─────────── design · front-end · product
