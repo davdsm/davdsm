@@ -36,6 +36,7 @@ Languages: **Portuguese** · **English** · a little Spanish.
   craft  ─────────── design · front-end · product
   season ─────────── 2019 → now
   mantra ─────────── grown, not built
+  clients ────────── Europe · Africa
 ```
 
 ---
