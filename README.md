@@ -25,6 +25,8 @@ We cultivate digital gardens — colour, form and craft, planted with intention.
 
 ### About
 
+> Focus: websites, product UI, and identity systems with a calm, seasonal pace.
+
 I'm **David** — founder of [DAVDSM](https://davdsm.pt), a Portuguese studio of design and code.
 
 I build calm, crafted interfaces for brands that want to feel grown, not assembled. React, TypeScript, and careful motion — rooted in real client work since 2019.
