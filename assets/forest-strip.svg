@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="Made of forest">
+  <defs>
+    <linearGradient id="strip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a1a0f"/>
+      <stop offset="50%" stop-color="#122219"/>
+      <stop offset="100%" stop-color="#1a3523"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="160" rx="20" fill="url(#strip)"/>
+  <text x="48" y="72" fill="#a3d4af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4">SINCE 2019</text>
+  <text x="48" y="112" fill="#edf7ef" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic">Made of forest. Beauty takes its time.</text>
+  <g transform="translate(900,48)" opacity="0.9">
+    <path d="M28 70 V 28" stroke="#6db882" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 30 C 28 4, 8 -8, -18 -8 C -18 24, 4 36, 28 30 Z" fill="#4a9460"/>
+    <path d="M28 30 C 28 4, 48 -8, 74 -8 C 74 24, 52 36, 28 30 Z" fill="#6db882"/>
+  </g>
+</svg>
