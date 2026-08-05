@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="From seed to blossom">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2fbf4"/>
+      <stop offset="100%" stop-color="#edf7ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="24" fill="url(#card)"/>
+
+  <!-- Seed -->
+  <g transform="translate(40,36)">
+    <circle cx="40" cy="40" r="28" fill="#d4edd9"/>
+    <ellipse cx="40" cy="42" rx="10" ry="14" fill="#357248"/>
+    <text x="40" y="98" text-anchor="middle" fill="#0a1a0f" font-family="Georgia, serif" font-size="20" font-weight="700">Seed</text>
+    <text x="40" y="122" text-anchor="middle" fill="#5a5a51" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">listen · soil</text>
+  </g>
+
+  <path d="M150 76 H 210" stroke="#a3d4af" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- Root -->
+  <g transform="translate(240,36)">
+    <circle cx="40" cy="40" r="28" fill="#c3edd1"/>
+    <path d="M40 28 C 28 48, 28 58, 40 68 C 52 58, 52 48, 40 28" fill="none" stroke="#22472e" stroke-width="2.5"/>
+    <path d="M40 40 C 30 52, 24 58, 18 62" fill="none" stroke="#357248" stroke-width="2"/>
+    <path d="M40 40 C 50 52, 56 58, 62 62" fill="none" stroke="#357248" stroke-width="2"/>
+    <text x="40" y="98" text-anchor="middle" fill="#0a1a0f" font-family="Georgia, serif" font-size="20" font-weight="700">Root</text>
+    <text x="40" y="122" text-anchor="middle" fill="#5a5a51" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">identity · form</text>
+  </g>
+
+  <path d="M350 76 H 410" stroke="#a3d4af" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- Grow -->
+  <g transform="translate(440,36)">
+    <circle cx="40" cy="40" r="28" fill="#a3d4af"/>
+    <path d="M40 62 V 28" stroke="#0a1a0f" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M40 40 C 28 34, 22 26, 20 18" fill="none" stroke="#22472e" stroke-width="2"/>
+    <path d="M40 34 C 52 28, 58 22, 60 14" fill="none" stroke="#22472e" stroke-width="2"/>
+    <text x="40" y="98" text-anchor="middle" fill="#0a1a0f" font-family="Georgia, serif" font-size="20" font-weight="700">Grow</text>
+    <text x="40" y="122" text-anchor="middle" fill="#5a5a51" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">design · code</text>
+  </g>
+
+  <path d="M550 76 H 610" stroke="#a3d4af" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- Blossom -->
+  <g transform="translate(640,36)">
+    <circle cx="40" cy="40" r="28" fill="#fce8d2"/>
+    <circle cx="40" cy="36" r="8" fill="#e87a28"/>
+    <circle cx="30" cy="40" r="6" fill="#f0a060"/>
+    <circle cx="50" cy="40" r="6" fill="#f0a060"/>
+    <circle cx="40" cy="48" r="6" fill="#f6c89a"/>
+    <text x="40" y="98" text-anchor="middle" fill="#0a1a0f" font-family="Georgia, serif" font-size="20" font-weight="700">Blossom</text>
+    <text x="40" y="122" text-anchor="middle" fill="#5a5a51" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">launch · care</text>
+  </g>
+
+  <!-- side note -->
+  <text x="820" y="70" fill="#357248" font-family="Georgia, serif" font-size="16" font-style="italic">from seed</text>
+  <text x="820" y="94" fill="#0a1a0f" font-family="Georgia, serif" font-size="16" font-style="italic">to blossom</text>
+  <text x="820" y="130" fill="#76766b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">the DAVDSM</text>
+  <text x="820" y="148" fill="#76766b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">season cycle</text>
+</svg>

@@ -1,103 +1,136 @@
 <!--
   davdsm/davdsm — GitHub profile README
-  Appears at the top of https://github.com/davdsm
+  Inspired by https://davdsm.pt — grown, not built.
 -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/banner.svg" width="100%" alt="DAVDSM — Grown, not built." />
+  <img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/banner.svg" width="100%" alt="We grow digital gardens." />
 
-<br /><br />
+  <br/>
 
-**Design & code, grown in Portugal.**
+  <img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/divider-bloom.svg" width="420" alt="" />
 
-We cultivate digital gardens — colour, form and craft, planted with intention.
+  <p>
+    <em>Colour, form and craft — gathered with intention,<br/>arranged with care, presented in full season.</em>
+  </p>
 
-<br />
-
-[![Website](https://img.shields.io/badge/davdsm.pt-0a1a0f?style=for-the-badge&logo=safari&logoColor=6db882)](https://davdsm.pt)
-[![Email](https://img.shields.io/badge/geral%40davdsm.pt-122219?style=for-the-badge&logo=protonmail&logoColor=a3d4af)](mailto:geral@davdsm.pt)
-[![Location](https://img.shields.io/badge/Portugal-1a3523?style=for-the-badge&logo=googlemaps&logoColor=6db882)](https://davdsm.pt)
+  <p>
+    <a href="https://davdsm.pt">
+      <img src="https://img.shields.io/badge/visit_the_garden-davdsm.pt-357248?style=for-the-badge&labelColor=0a1a0f&color=357248" alt="davdsm.pt" />
+    </a>
+    &nbsp;
+    <a href="mailto:geral@davdsm.pt">
+      <img src="https://img.shields.io/badge/write_us-geral%40davdsm.pt-0a1a0f?style=for-the-badge&labelColor=122219&color=4a9460" alt="geral@davdsm.pt" />
+    </a>
+  </p>
 
 </div>
 
 ---
-
-### About
-
-> Focus: websites, product UI, and identity systems with a calm, seasonal pace.
-
-I'm **David** — founder of [DAVDSM](https://davdsm.pt), a Portuguese studio of design and code.
-
-I build calm, crafted interfaces for brands that want to feel grown, not assembled. React, TypeScript, and careful motion — rooted in real client work since 2019.
-
-Languages: **Portuguese** · **English** · a little Spanish.
-
-```text
-  studio ─────────── Portugal
-  craft  ─────────── design · front-end · product
-  season ─────────── 2019 → now
-  mantra ─────────── grown, not built
-  clients ────────── Europe · Africa
-```
-
----
-
-### Selected work
-
-| Project | What grew |
-| --- | --- |
-| [**Forezguima**](https://davdsm.pt/#/work/forezguima) | Catalogue-driven presence for precision cutting tools |
-| [**PHF Concept**](https://davdsm.pt/#/work/phfConcept) | Industrial ventilation — photography-led, multilingual |
-| [**AgraWines**](https://davdsm.pt/#/work/agraWines) | Organic Minho wines — cinematic scroll & custom CMS |
-| [**AM Prestige**](https://davdsm.pt/#/work/amPrestige) | Classic car hire, curated like a printed catalogue |
-| [**Trama Arquitetos**](https://davdsm.pt/#/work/tramaArquitetos) | Film-first architecture portfolio |
-| [**Impero Victoria**](https://davdsm.pt/#/work/imperoVictoria) | Fashion showroom linking brands to Portuguese factories |
-
-→ Full garden: **[davdsm.pt](https://davdsm.pt/#/work)**
-
----
-
-### Stack I tend to plant with
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0a1a0f?style=flat-square&logo=typescript&logoColor=6db882)
-![React](https://img.shields.io/badge/React-0a1a0f?style=flat-square&logo=react&logoColor=6db882)
-![Next.js](https://img.shields.io/badge/Next.js-0a1a0f?style=flat-square&logo=nextdotjs&logoColor=a3d4af)
-![Vite](https://img.shields.io/badge/Vite-0a1a0f?style=flat-square&logo=vite&logoColor=e87a28)
-![Node.js](https://img.shields.io/badge/Node.js-0a1a0f?style=flat-square&logo=nodedotjs&logoColor=4a9460)
-![Tailwind](https://img.shields.io/badge/Tailwind-0a1a0f?style=flat-square&logo=tailwindcss&logoColor=6db882)
-![Svelte](https://img.shields.io/badge/Svelte-0a1a0f?style=flat-square&logo=svelte&logoColor=e87a28)
-![Vercel](https://img.shields.io/badge/Vercel-0a1a0f?style=flat-square&logo=vercel&logoColor=edf7ef)
+### Where ideas come into bloom
+
+I'm **David**, founder of **[DAVDSM](https://davdsm.pt)** — a Portuguese studio of design and code.
+
+I cultivate calm interfaces for brands that want to feel **grown, not assembled**.  
+React, TypeScript, careful motion — rooted in real client work since **2019**.
+
+`Portuguese` · `English` · a little `Spanish`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/forest-strip.svg" width="100%" alt="Made of forest. Beauty takes its time." />
+</div>
+
+---
+
+<div align="center">
+
+### From seed to blossom
+
+<em>The same craft cycle you meet on the site.</em>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/craft.svg" width="100%" alt="Seed → Root → Grow → Blossom" />
 
 </div>
 
 ---
+
+### Freshly planted
+
+Projects still finding their spring light — open any bud on [davdsm.pt](https://davdsm.pt/#/work).
+
+| Project | Season note |
+| --- | --- |
+| [**Forezguima**](https://davdsm.pt/#/work/forezguima) | Precision tools, calm catalogue presence |
+| [**PHF Concept**](https://davdsm.pt/#/work/phfConcept) | Industrial air, photography-led & multilingual |
+| [**AgraWines**](https://davdsm.pt/#/work/agraWines) | Organic Minho wines — cinematic scroll & CMS |
+| [**AM Prestige**](https://davdsm.pt/#/work/amPrestige) | Classic hire, curated like a printed catalogue |
+| [**Trama Arquitetos**](https://davdsm.pt/#/work/tramaArquitetos) | Film-first architecture portfolio |
+| [**Impero Victoria**](https://davdsm.pt/#/work/imperoVictoria) | Fashion showroom × Portuguese factories |
+
+<p align="center">
+  <a href="https://davdsm.pt/#/work"><strong>See the full garden →</strong></a>
+</p>
+
+---
+
+<div align="center">
+
+### Tools I plant with
+
+<br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0a1a0f?style=for-the-badge&logo=typescript&logoColor=6db882)
+![React](https://img.shields.io/badge/React-0a1a0f?style=for-the-badge&logo=react&logoColor=6db882)
+![Next.js](https://img.shields.io/badge/Next.js-0a1a0f?style=for-the-badge&logo=nextdotjs&logoColor=a3d4af)
+![Vite](https://img.shields.io/badge/Vite-0a1a0f?style=for-the-badge&logo=vite&logoColor=e87a28)
+![Node.js](https://img.shields.io/badge/Node.js-0a1a0f?style=for-the-badge&logo=nodedotjs&logoColor=4a9460)
+![Tailwind](https://img.shields.io/badge/Tailwind-0a1a0f?style=for-the-badge&logo=tailwindcss&logoColor=6db882)
+![Svelte](https://img.shields.io/badge/Svelte-0a1a0f?style=for-the-badge&logo=svelte&logoColor=e87a28)
+![Vercel](https://img.shields.io/badge/Vercel-0a1a0f?style=for-the-badge&logo=vercel&logoColor=edf7ef)
+
+</div>
+
+---
+
+<div align="center">
 
 ### Currently tending
 
-Open to thoughtful collaborations — websites, product UI, and identity systems that want to grow slowly and well.
+Open to thoughtful collaborations — websites, product UI, and identity systems  
+that want to grow **slowly and well**.
 
----
+<br/>
 
-### Growing elsewhere
+```text
+           *
+      studio · Portugal
+    craft · design · code
+   clients · Europe · Africa
+      season · 2019 → now
+    mantra · grown, not built
+           *
+```
 
-<div align="center">
+<br/>
 
-[![Website](https://img.shields.io/badge/Website-davdsm.pt-357248?style=for-the-badge&labelColor=0a1a0f)](https://davdsm.pt)
-[![Email](https://img.shields.io/badge/Email-geral%40davdsm.pt-357248?style=for-the-badge&logo=mail.ru&logoColor=white&labelColor=0a1a0f)](mailto:geral@davdsm.pt)
+<a href="mailto:geral@davdsm.pt">
+  <img src="https://img.shields.io/badge/plant_a_message-geral%40davdsm.pt-357248?style=for-the-badge&labelColor=0a1a0f" alt="Plant a message" />
+</a>
 
-</div>
+<br/><br/>
 
-<br />
+<img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/footer.svg" width="320" alt="Wild flowers, brighter springs." />
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/footer.svg" width="280" alt="Grown, not built." />
-
-<br />
-
-<sub>© DAVDSM · Portugal</sub>
+<sub>© DAVDSM · Portugal · <a href="https://davdsm.pt">davdsm.pt</a></sub>
 
 </div>
