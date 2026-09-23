@@ -62,6 +62,18 @@ type Feature = {
 
 Interfaces I’ve designed and built end-to-end — product UI, front-end architecture, and the glue around them.
 
+<p align="center">
+  <a href="https://www.sek-construction.com/">
+    <img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/work/sek.jpg" width="820" alt="SEK Construction — luxury construction atelier on the French Riviera" />
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://www.sek-construction.com/">SEK Construction</a></strong><br/>
+  <sub>React · motion · luxury construction atelier · Côte d’Azur</sub><br/>
+  <sub><a href="https://www.sek-construction.com/">sek-construction.com</a></sub>
+</p>
+
 <table>
   <tr>
     <td width="50%">
@@ -105,6 +117,7 @@ Interfaces I’ve designed and built end-to-end — product UI, front-end archit
 
 | Repo | What it is |
 | --- | --- |
+| [**SEK**](https://github.com/davdsm/SEK) | React + motion — [sek-construction.com](https://www.sek-construction.com/) |
 | [**frebrico**](https://github.com/davdsm/frebrico) | Next.js + Tailwind — animated product site |
 | [**walkys**](https://github.com/davdsm/walkys) | React Router v7 e-commerce experiment |
 | [**Singula**](https://github.com/davdsm/Singula) | Remix + Tailwind brand site |
