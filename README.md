@@ -2,9 +2,7 @@
   github.com/davdsm — personal developer profile
 -->
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/davdsm/davdsm/main/assets/banner.svg" width="100%" alt="Hey, I'm David." />
-</div>
+Hi, I'm David.
 
 <br/>
 
